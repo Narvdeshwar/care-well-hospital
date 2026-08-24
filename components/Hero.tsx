@@ -90,7 +90,7 @@ export default function Hero() {
             transition={{ duration: 1, ease: "easeOut" }}
           >
             {/* Main Image with Premium Framing */}
-            <div className="relative w-full max-w-lg aspect-[4/5] rounded-t-[10rem] rounded-b-3xl overflow-hidden shadow-[0_30px_60px_rgb(0,0,0,0.12)] border-[8px] border-white z-10">
+            <div className="relative w-full max-w-md lg:max-w-lg aspect-square sm:aspect-[4/5] max-h-[65vh] rounded-t-[10rem] rounded-b-3xl overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.12)] border-4 md:border-[6px] border-white z-10">
               <div className="absolute inset-0 bg-gradient-to-tr from-red-900/10 via-transparent to-transparent mix-blend-overlay z-10 pointer-events-none" />
               <Image 
                 src="/hero-section.webp" 
@@ -101,8 +101,8 @@ export default function Hero() {
             </div>
 
             {/* Decorative Gold Ring */}
-            <div className="absolute top-10 right-10 w-32 h-32 rounded-full border border-amber-300/40 z-0" />
-            <div className="absolute bottom-20 left-0 w-48 h-48 rounded-full border border-red-200/40 z-0" />
+            <div className="absolute top-4 right-4 md:top-10 md:right-10 w-24 h-24 md:w-32 md:h-32 rounded-full border border-amber-300/40 z-0" />
+            <div className="absolute bottom-10 left-[-5%] md:bottom-20 md:left-0 w-32 h-32 md:w-48 md:h-48 rounded-full border border-red-200/40 z-0" />
           </motion.div>
         </div>
       </div>

@@ -26,7 +26,7 @@ export default function AyushmanYojana() {
             <div className="flex flex-col items-center group">
               <div className="w-40 md:w-48 lg:w-full max-w-[220px] aspect-[3/4] relative overflow-hidden rounded-t-[5rem] rounded-b-xl border-[6px] border-white shadow-[0_15px_40px_rgb(0,0,0,0.12)] bg-orange-50 transition-transform duration-500 group-hover:-translate-y-2">
                 <Image 
-                  src="/pm-modi.jpg" 
+                  src="/pm-modi.png" 
                   alt="Hon'ble PM Shri Narendra Modi"
                   fill
                   className="object-cover object-top"
@@ -73,7 +73,7 @@ export default function AyushmanYojana() {
             <div className="flex flex-col items-center group">
               <div className="w-40 md:w-48 lg:w-full max-w-[220px] aspect-[3/4] relative overflow-hidden rounded-t-[5rem] rounded-b-xl border-[6px] border-white shadow-[0_15px_40px_rgb(0,0,0,0.12)] bg-orange-50 transition-transform duration-500 group-hover:-translate-y-2">
                 <Image 
-                  src="/cm-yogi.jpg" 
+                  src="/cm-yogi.png" 
                   alt="Hon'ble CM Shri Yogi Adityanath"
                   fill
                   className="object-cover object-top"
