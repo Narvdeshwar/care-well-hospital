@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 
-// Actual gallery images from the public/gallery folder
 export const galleryImages = [
   { src: "/gallery/icu.webp", alt: "State-of-the-art Intensive Care Unit", category: "ICU" },
   { src: "/gallery/operation.webp", alt: "Advanced Modular Operation Theater", category: "Operation Theater" },
@@ -22,7 +21,7 @@ export default function Gallery() {
   return (
     <section id="gallery" className="py-24 bg-white border-t border-slate-100">
       <div className="container mx-auto px-4 md:px-6">
-        <motion.div 
+        <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -60,7 +59,7 @@ export default function Gallery() {
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20" />
-              
+
               <div className="absolute bottom-6 left-6 right-6 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 z-30">
                 <p className="text-amber-400 text-xs font-bold uppercase tracking-wider mb-1">{image.category}</p>
                 <p className="text-white font-serif text-xl font-bold">{image.alt}</p>
@@ -69,13 +68,13 @@ export default function Gallery() {
           ))}
         </div>
 
-        <motion.div 
+        <motion.div
           className="mt-14 flex justify-center"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
         >
-          <Button 
+          <Button
             asChild
             variant="outline"
             size="lg"
