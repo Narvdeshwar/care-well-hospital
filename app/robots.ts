@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/private/'],
     },
-    sitemap: 'https://care-well-hospital.vercel.app/sitemap.xml',
+    sitemap: 'https://care-well-hospital-six.vercel.app/sitemap.xml',
   }
 }

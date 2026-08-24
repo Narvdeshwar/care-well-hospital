@@ -18,6 +18,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://care-well-hospital-six.vercel.app"),
   title: "Care Well Super Speciality Hospital | Best Hospital in Nandaur, Mehdawal",
   description: "Care Well Super Speciality Hospital provides advanced healthcare, 24/7 emergency services, and free treatment under Ayushman Bharat Yojana in Nandaur, Uttar Pradesh.",
   keywords: ["Hospital in Nandaur", "Best hospital in Mehdawal", "Ayushman Bharat Hospital", "Emergency Hospital UP", "Care Well Super Speciality Hospital", "Cashless treatment"],
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Care Well Super Speciality Hospital",
     description: "Advanced healthcare and compassionate care, under one roof. 24/7 emergency response.",
-    url: "https://care-well-hospital.vercel.app", // Adjust if domain changes
+    url: "https://care-well-hospital-six.vercel.app", // Adjust if domain changes
     siteName: "Care Well Super Speciality Hospital",
     images: [
       {
