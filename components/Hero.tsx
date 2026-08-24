@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { hospitalConfig } from "@/config/hospital";
 import { ArrowRight, Clock, Users } from "lucide-react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -91,10 +92,11 @@ export default function Hero() {
             {/* Main Image with Premium Framing */}
             <div className="relative w-full max-w-lg aspect-[4/5] rounded-t-[10rem] rounded-b-3xl overflow-hidden shadow-[0_30px_60px_rgb(0,0,0,0.12)] border-[8px] border-white z-10">
               <div className="absolute inset-0 bg-gradient-to-tr from-red-900/10 via-transparent to-transparent mix-blend-overlay z-10 pointer-events-none" />
-              <img
-                src="/hero-section.webp"
-                alt="Care Well Super Speciality Hospital"
-                className="w-full h-full object-contains"
+              <Image 
+                src="/hero-section.webp" 
+                alt="Care Well Super Speciality Hospital" 
+                fill
+                className="object-cover object-center"
               />
             </div>
 

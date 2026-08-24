@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ShieldCheck, HeartPulse } from "lucide-react";
+import Image from "next/image";
 
 export default function AyushmanYojana() {
   return (
@@ -24,11 +25,11 @@ export default function AyushmanYojana() {
           <div className="w-full lg:w-1/4 flex justify-center lg:justify-start order-2 lg:order-1">
             <div className="flex flex-col items-center group">
               <div className="w-40 md:w-48 lg:w-full max-w-[220px] aspect-[3/4] relative overflow-hidden rounded-t-[5rem] rounded-b-xl border-[6px] border-white shadow-[0_15px_40px_rgb(0,0,0,0.12)] bg-orange-50 transition-transform duration-500 group-hover:-translate-y-2">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img 
+                <Image 
                   src="/pm-modi.jpg" 
                   alt="Hon'ble PM Shri Narendra Modi"
-                  className="w-full h-full object-cover object-top"
+                  fill
+                  className="object-cover object-top"
                 />
                 {/* Gradient overlay at bottom for text readability if needed */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -71,11 +72,11 @@ export default function AyushmanYojana() {
           <div className="w-full lg:w-1/4 flex justify-center lg:justify-end order-3 lg:order-3">
             <div className="flex flex-col items-center group">
               <div className="w-40 md:w-48 lg:w-full max-w-[220px] aspect-[3/4] relative overflow-hidden rounded-t-[5rem] rounded-b-xl border-[6px] border-white shadow-[0_15px_40px_rgb(0,0,0,0.12)] bg-orange-50 transition-transform duration-500 group-hover:-translate-y-2">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img 
+                <Image 
                   src="/cm-yogi.jpg" 
                   alt="Hon'ble CM Shri Yogi Adityanath"
-                  className="w-full h-full object-cover object-top"
+                  fill
+                  className="object-cover object-top"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
