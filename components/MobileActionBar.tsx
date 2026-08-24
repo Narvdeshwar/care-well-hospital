@@ -2,6 +2,7 @@
 
 import { PhoneCall, MessageCircle, CalendarPlus } from "lucide-react";
 import { hospitalConfig } from "@/config/hospital";
+import BookModalWrapper from "./BookModalWrapper";
 
 export default function MobileActionBar() {
   return (
@@ -28,13 +29,12 @@ export default function MobileActionBar() {
 
       <div className="w-[1px] bg-slate-200 my-2" />
       
-      <a
-        href="#appointment"
-        className="flex-1 flex flex-col items-center justify-center py-3 bg-red-600 text-white active:bg-red-700 transition-colors"
-      >
-        <CalendarPlus className="h-5 w-5 mb-1" />
-        <span className="text-[10px] font-semibold tracking-wide">BOOK</span>
-      </a>
+      <BookModalWrapper className="flex-1 flex flex-col items-center justify-center cursor-pointer">
+        <div className="flex-1 w-full flex flex-col items-center justify-center py-3 bg-red-600 text-white active:bg-red-700 transition-colors">
+          <CalendarPlus className="h-5 w-5 mb-1" />
+          <span className="text-[10px] font-semibold tracking-wide">BOOK</span>
+        </div>
+      </BookModalWrapper>
     </div>
   );
 }

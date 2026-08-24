@@ -5,6 +5,7 @@ import { hospitalConfig } from "@/config/hospital";
 import { ArrowRight, Clock, Users } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import BookModalWrapper from "./BookModalWrapper";
 
 export default function Hero() {
   return (
@@ -49,11 +50,11 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
-              <Button size="lg" className="rounded-full shadow-[0_8px_30px_rgb(185,28,28,0.25)] hover:shadow-[0_12px_40px_rgb(185,28,28,0.35)] text-base px-8 h-14 bg-red-700 hover:bg-red-800 transition-all duration-300" asChild>
-                <a href="#appointment">
+              <BookModalWrapper>
+                <Button size="lg" className="rounded-full shadow-[0_8px_30px_rgb(185,28,28,0.25)] hover:shadow-[0_12px_40px_rgb(185,28,28,0.35)] text-base px-8 h-14 bg-red-700 hover:bg-red-800 transition-all duration-300">
                   Book Consultation <ArrowRight className="ml-3 h-5 w-5" />
-                </a>
-              </Button>
+                </Button>
+              </BookModalWrapper>
               <Button size="lg" variant="outline" className="rounded-full bg-white/80 backdrop-blur-sm text-base px-8 h-14 border-slate-200 hover:border-amber-500 hover:bg-white transition-all duration-300 shadow-sm" asChild>
                 <a href={`https://wa.me/${hospitalConfig.contact.whatsappUrl}`} target="_blank" rel="noreferrer">
                   Talk to Us on WhatsApp
